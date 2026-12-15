@@ -1,0 +1,33 @@
+{
+  "slug": "R_S_fold0",
+  "fold": 0,
+  "variant": "R + S",
+  "n_train": 7192,
+  "n_val": 800,
+  "epochs": 40,
+  "steps": 9000,
+  "train_sec": 1089.2,
+  "peak_vram_mb": 4577.1,
+  "val_map50": 0.3688,
+  "val_map50_95": 0.1636,
+  "test_map50": 0.3305,
+  "test_map50_95": 0.1403,
+  "per_class_ap50": {
+    "D00": 0.2968,
+    "D10": 0.2683,
+    "D20": 0.3901,
+    "D40": 0.3669
+  },
+  "noise_map50": {
+    "clean": 0.3305,
+    "mild": 0.3016,
+    "medium": 0.1318,
+    "severe": 0.0217
+  },
+  "noise_map50_95": {
+    "clean": 0.1403,
+    "mild": 0.1255,
+    "medium": 0.0549,
+    "severe": 0.0082
+  }
+}
