@@ -1,0 +1,7 @@
+train: /Users/artem/PycharmProjects/ML-final/reports/rdd2022_training/dataset_lists/R_S_fold2_train.txt
+val: /Users/artem/PycharmProjects/ML-final/reports/rdd2022_training/dataset_lists/R_S_fold2_val.txt
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40

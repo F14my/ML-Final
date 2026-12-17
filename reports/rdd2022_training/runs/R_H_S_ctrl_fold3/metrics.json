@@ -1,0 +1,33 @@
+{
+  "slug": "R_H_S_ctrl_fold3",
+  "fold": 3,
+  "variant": "R + H + S_ctrl",
+  "n_train": 3448,
+  "n_val": 800,
+  "epochs": 40,
+  "steps": 4320,
+  "train_sec": 4718.8,
+  "peak_vram_mb": 3239.7,
+  "val_map50": 0.209,
+  "val_map50_95": 0.0837,
+  "test_map50": 0.216,
+  "test_map50_95": 0.0851,
+  "per_class_ap50": {
+    "D00": 0.1902,
+    "D10": 0.1644,
+    "D20": 0.2889,
+    "D40": 0.2207
+  },
+  "noise_map50": {
+    "clean": 0.216,
+    "mild": 0.1915,
+    "medium": 0.0617,
+    "severe": 0.0041
+  },
+  "noise_map50_95": {
+    "clean": 0.0851,
+    "mild": 0.077,
+    "medium": 0.0218,
+    "severe": 0.0012
+  }
+}
